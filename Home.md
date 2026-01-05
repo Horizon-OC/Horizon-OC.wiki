@@ -1,4 +1,4 @@
-### Welcome to the Horizon OC Wiki!
+# Welcome to the Horizon OC Wiki!
 
 This page will guide you through getting set up!
 
@@ -17,5 +17,6 @@ This page will guide you through getting set up!
 kip1=atmosphere/kips/hoc.kip
 secmon=exosphere.bin
 ```
-9. Create two new boot entries which do NOT contain the additional lines. This allows you to boot your console even if your overclock is unsafe
-Horizon OC is now fully set up. The next step is to follow a guide based on your console revision, which are in this wiki
+9. Create two new boot entries which do NOT contain the additional lines. This allows you to boot your console even if your overclock is unsafe<br>
+
+## Horizon OC is now fully set up. The next step is to follow a guide based on your console revision, which are in this wiki
