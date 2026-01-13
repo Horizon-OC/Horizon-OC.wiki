@@ -2,7 +2,10 @@
 |--------------|------------|------------------------|------------------------|------------------------|------------------------|-------------------|
 | Souldbminer  | AA-MGCL    | Untested               | 2533MHz@1175/640       | Untested               | 2933MHz@1175/640       | Common            |
 | Souldbminer  | WT:F       | Untested               | 2433MHz@1175/600       | Untested               | Untested               | ST                |
-| Lightos_     | AA-MGCL    | Untested               | 2600@1212/640          | Untested               | 2933MHz@1175/640       | (4-4-8) 5-5-7-5-6 |
+| Souldbminer  | HB-MGCH    | Untested               | 2188MHz@1175/640       | Untested               | Untested               | ST                |
+| Samybigio    | HB-MGCH    | Untested               | 2360MHz@1212/640       | Untested               | Untested               | ST                |
+| Lightos_     | HB-MGCH    | Untested               | 2166MHz@2169/640       | Untested               | Untested               | ST                |
+| Lightos_     | AA-MGCL    | Untested               | 2600MHz@1212/640       | Untested               | 2933MHz@1175/640       | (4-4-8) 5-5-7-5-6 |
 |              |            |                        |                        |                        |                        |                   |
 |              |            |                        |                        |                        |                        |                   |
 |              |            |                        |                        |                        |                        |                   |
