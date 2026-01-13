@@ -1,4 +1,4 @@
-| Owner of RAM | RAM Module | Max Frequency (1331 tWRl) | Max Frequency (1600 tWRl) | Max Frequency (1866 tWRl) | Max Frequency (2133 tWRl) | Timings           |
+| Owner of RAM | RAM Module | Max Frequency (1331 tWRL) | Max Frequency (1600 tWRL) | Max Frequency (1866 tWRL) | Max Frequency (2133 tWRL) | Timings           |
 |--------------|------------|------------------------|------------------------|------------------------|------------------------|-------------------|
 | Souldbminer  | AA-MGCL    | Untested               | 2533MHz@1175/640       | Untested               | 2933MHz@1175/640       | Common            |
 | Souldbminer  | WT:F       | Untested               | 2433MHz@1175/600       | Untested               | Untested               | ST                |
