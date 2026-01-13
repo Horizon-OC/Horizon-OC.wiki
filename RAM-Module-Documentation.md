@@ -6,7 +6,7 @@
 | Samybigio    | HB-MGCH    | Untested               | 2360MHz@1212/640       | Untested               | Untested               | ST                |
 | Lightos_     | HB-MGCH    | Untested               | 2166MHz@2169/640       | Untested               | Untested               | ST                |
 | Lightos_     | AA-MGCL    | Untested               | 2600MHz@1212/640       | Untested               | 2933MHz@1175/640       | (4-4-8) 5-5-7-5-6 |
-|              |            |                        |                        |                        |                        |                   |
+| Delta        | AM-MGCJ    | Untested               | 2366MHz@1175/640       | Untested               | 2933MHz@1175/640       | (4-2-8) 1-4-4-4-6 |
 |              |            |                        |                        |                        |                        |                   |
 |              |            |                        |                        |                        |                        |                   |
 |              |            |                        |                        |                        |                        |                   |
