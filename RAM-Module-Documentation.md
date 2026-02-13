@@ -9,8 +9,8 @@
 | Delta        | AM-MGCJ    | Untested               | 2366MHz@1175/640       | Untested               | 2933MHz@1175/640       | (4-2-8) 1-4-4-4-6 |
 | Happy        | AA-MGCL    | Untested               | 2400MHz@1175/640       | Untested               | Untested               | (5-4-9) 7-6-7-8-6 |
 | Frost        | WT:B       | Untested               | 2600MHz@1175/600       | Untested               | 3133MHz@1175/640       | ST                |
-| Flopsider    | AA-MGCL    | Untested               | 2400MHz@1237/640       | Untested               | 2766@1237/640          | (3-3-4) 1-1-5-5-6 |   
-|              |            |                        |                        |                        |                        |                   |
+| Flopsider    | AA-MGCL    | Untested               | 2400MHz@1237/640       | Untested               | Untested               | (3-3-4) 1-1-5-5-6 |   
+| Samybigio    | WT:B       | Untested               | 2600MHz@1175/600       | Untested               | 3266MHz@1175/640       | ST                |
 |              |            |                        |                        |                        |                        |                   |
 |              |            |                        |                        |                        |                        |                   |
 |              |            |                        |                        |                        |                        |                   |
