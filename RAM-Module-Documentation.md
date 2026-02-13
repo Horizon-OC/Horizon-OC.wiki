@@ -12,7 +12,6 @@
 | Happy        | AA-MGCL    | Untested               | 2400MHz@1175/640       | Untested               | Untested               | (5-4-9) 7-6-7-8-6 |
 | Frost        | WT:B       | Untested               | 2600MHz@1175/600       | Untested               | 3133MHz@1175/640       | ST                |
 | Samybigio    | WT:B       | Untested               | 2600MHz@1175/600       | Untested               | 3266MHz@1175/640       | ST                |
-|
 
 # Overvolt
 | Owner of RAM | RAM Module | Max Frequency (1331 tWRL) | Max Frequency (1600 tWRL) | Max Frequency (1866 tWRL) | Max Frequency (2133 tWRL) | Timings           |
